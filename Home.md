@@ -1,5 +1,3 @@
-Welcome to the shayanne_vcc_3 wiki!
-
 # Turbo Powered Skateboards 🛹⚡
 
 Welcome to the Turbo Powered Skateboards Wiki.
