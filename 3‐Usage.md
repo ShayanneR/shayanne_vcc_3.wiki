@@ -9,8 +9,3 @@ To use the Turbo Powered Snail Skateboard:
 5. Recharge the battery after extended use.
 
 For legal information and permissions, see the License file in this repository.
-
-
-<footer>
-&copy; 2026 Turbo Powered Snail Skateboards
-</footer>
