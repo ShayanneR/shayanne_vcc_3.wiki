@@ -7,4 +7,4 @@
 - Contributing
 - Credits
 
-See the [License](MIT/LICENSE) file for more information.
+See the [License](.../LICENSE) file for more information.
