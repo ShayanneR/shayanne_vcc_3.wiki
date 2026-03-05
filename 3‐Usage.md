@@ -8,4 +8,4 @@ To use the Turbo Powered Snail Skateboard:
 4. Use the braking system to slow down safely.
 5. Recharge the battery after extended use.
 
-For legal information and permissions, see the License file in this repository.
+**For legal information and permissions, see the License file in this repository.**
