@@ -12,5 +12,5 @@ Ways to contribute include:
 Please follow standard Git workflow practices when submitting contributions.
 
 <footer>
-&copy; 2026 Turbo Powered Skateboards
+&copy; 2026 Turbo Powered Snail Skateboards
 </footer>
