@@ -7,4 +7,4 @@
 - Contributing
 - Credits
 
-License information is available in the repository.
+See the [License](../LICENSE) file for more information.
