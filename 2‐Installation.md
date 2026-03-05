@@ -8,7 +8,3 @@ Follow these steps to install the Turbo Powered Snail Skateboard system.
 4. Charge the battery fully before first use.
 
 Always follow safety instructions when installing powered components.
-
-<footer>
-&copy; 2026 Turbo Powered Snail Skateboards
-</footer>
