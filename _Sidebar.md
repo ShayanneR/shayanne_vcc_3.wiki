@@ -1,6 +1,6 @@
 **Sidebar Navigation**
 
-- [home](https://github.com/ShayanneR/shayanne_vcc_3/wiki)
+- [Home](https://github.com/ShayanneR/shayanne_vcc_3/wiki)
 - [Description](https://github.com/ShayanneR/shayanne_vcc_3/wiki/1%E2%80%90Description)
 - [Installation](https://github.com/ShayanneR/shayanne_vcc_3/wiki/2%E2%80%90Installation)
 - [Usage](https://github.com/ShayanneR/shayanne_vcc_3/wiki/3%E2%80%90Usage)
