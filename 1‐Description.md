@@ -10,7 +10,7 @@ Key features include:
 - Smart braking technology
 
 These boards are intended for snails who want to explore the next generation of personal mobility.
-
+&nbsp
 <footer>
 &copy; 2026 Turbo Powered Snail Skateboards
 </footer>
