@@ -2,7 +2,7 @@
 
 To use the Turbo Powered Snail Skateboard:
 
-1. Secure snail to skateboard.
+1. Secure large snail to the skateboard.
 2. Power on the board using the control switch.
 3. Gradually apply throttle using the handheld controller.
 4. Use the braking system to slow down safely.
