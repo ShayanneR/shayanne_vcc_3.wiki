@@ -1,9 +1,9 @@
 ## Wiki Navigation
 
-- [Home](Home)
-- [Description](1-Description)
-- [Installation](2-Installation)
-- [Usage](3-Usage)
-- [Contributing](4-Contributing)
-- [Credits](5-Credits)
+- [Home](https://github.com/ShayanneR/shayanne_vcc_3/wiki/Home)
+- [Description](https://github.com/ShayanneR/shayanne_vcc_3/wiki/1-Description)
+- [Installation](https://github.com/ShayanneR/shayanne_vcc_3/wiki/2-Installation)
+- [Usage](https://github.com/ShayanneR/shayanne_vcc_3/wiki/3-Usage)
+- [Contributing](https://github.com/ShayanneR/shayanne_vcc_3/wiki/4-Contributing)
+- [Credits](https://github.com/ShayanneR/shayanne_vcc_3/wiki/5-Credits)
 - [License](https://github.com/ShayanneR/shayanne_vcc_3/blob/main/LICENSE)
