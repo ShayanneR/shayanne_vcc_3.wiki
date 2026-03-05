@@ -14,5 +14,5 @@ Use the pages in this wiki to learn more about the project, how to install the s
 - Credits
 
 <footer>
-&copy; 2026 Turbo Powered Skateboards
+&copy; 2026 Turbo Powered Snail Skateboards
 </footer>
